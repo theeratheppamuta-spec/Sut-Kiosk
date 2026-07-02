@@ -200,6 +200,7 @@ body {
     border: none;
     display: grid;
     place-items: center;
+    background: transparent;
     box-shadow: 0 14px 30px rgba(20, 42, 77, 0.16);
     cursor: pointer;
     z-index: 2;
@@ -221,6 +222,7 @@ body {
     border: none;
     display: grid;
     place-items: center;
+    background: transparent;
     box-shadow: 0 14px 30px rgba(20, 42, 77, 0.16);
     cursor: pointer;
     z-index: 2;
